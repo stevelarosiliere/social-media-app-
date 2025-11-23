@@ -1,0 +1,27 @@
+> rest-express@1.0.0 dev
+Re-optimizing dependencies because lockfile has changed
+6:27:59 AM [express] serving on port 5000
+Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+6:28:04 AM [express] GET /api/auth/user 401 in 6ms :: {"message":"Unauthorized"}
+6:28:10 AM [express] GET /api/auth/user 304 in 564ms :: {"id":"42938617","email":"craig@aussiesoles.…
+=== SOCIAL ACCOUNTS ENDPOINT ===
+User ID: 42938617
+6:28:11 AM [express] GET /api/dashboard/recent-activity 200 in 121ms
+6:28:11 AM [express] GET /api/analytics/overview 304 in 183ms :: {"totalFollowers":0,"totalPosts":0,…
+No Ayrshare profile key found
+6:28:11 AM [express] GET /api/social-accounts 304 in 517ms :: []
+6:28:40 AM [express] GET /api/auth/user 304 in 520ms :: {"id":"42938617","email":"craig@aussiesoles.…
+=== SOCIAL ACCOUNTS ENDPOINT ===
+User ID: 42938617
+6:28:40 AM [express] GET /api/dashboard/recent-activity 200 in 118ms
+6:28:40 AM [express] GET /api/analytics/overview 304 in 173ms :: {"totalFollowers":0,"totalPosts":0,…
+No Ayrshare profile key found
+6:28:40 AM [express] GET /api/social-accounts 304 in 528ms :: []
+Failed to create Ayrshare profile: {"action":"create","status":"error","code":146,"message":"Profile title already exists. Duplicate profile titles are not allowed. Please choose a different title: Craig Taplin"}
+6:28:54 AM [express] POST /api/social-accounts/connect 500 in 1314ms :: {"message":"Failed to create…
+Failed to create Ayrshare profile: {"action":"create","status":"error","code":146,"message":"Profile title already exists. Duplicate profile titles are not allowed. Please choose a different title: Craig Taplin"}
+6:29:04 AM [express] POST /api/social-accounts/connect 500 in 909ms :: {"message":"Failed to create …
+Failed to create Ayrshare profile: {"action":"create","status":"error","code":146,"message":"Profile title already exists. Duplicate profile titles are not allowed. Please choose a different title: Craig Taplin"}
+6:29:17 AM [express] POST /api/social-accounts/connect 500 in 1260ms :: {"message":"Failed to create…
